@@ -44,3 +44,5 @@ Once everything has been installed, you can navigate to where Love Potion has be
 
 ### Dropbox users
 If you are building a CIA version for Custom Firmware, I have built a script that handles generating QR Codes for FBI through Dropbox. Download the `dropbox.py` script from [here](https://www.dropbox.com/download?dl=packages/dropbox.py)<sup>1</sup> and place it inside of `~/Dropbox/`. Now download my fancy python script [here](https://www.dropbox.com/s/sjs11453lnzbrb1/driveqr.py?dl=1). Copy this script to /usr/bin for easier use. Now you can just run `driveqr.py {filename}` and as long as the file exists in the Dropbox folder, it can grab the share link and generate a QR for FBI. It will automatically copy the URL to the QR so you may paste it in a preferred browser to view and scan.
+
+<sup>1</sup>[Dropbox CLI](https://www.dropbox.com/help/desktop-web/linux-commands)
