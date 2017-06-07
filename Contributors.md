@@ -1,3 +1,33 @@
 ### Hall of Fame
 * VideahGams
+    * Original contributions
+    * Inspiration for 3DS Homebrew
 * Mik Embley
+    * Contributing to the original version
+
+
+### Contributing
+
+Anyone can contribute to LövePotion, but there are a few guidelines.
+
+<p align="center">
+    <img src="https://imgs.xkcd.com/comics/standards.png"/>
+</p>
+
+### Pull Requests
+
+Tabs for indentation, no spaces please.
+Keep Allman braces for consistency.
+Class objects **require** a wrapper. This ensures they work as intended. 
+    * For an example, please look at the `filesystem` module, specifically file.(cpp/h) and wrap_file.(cpp/h) 
+Module objects do not require a wrapper. They should be **singletons** if access is needed.
+
+If you add an external library, please add the respective license to the license folder.
+Accurately test your changes, if it's a change that improves performance for example, make sure it actually improves performance!
+
+### Issues
+
+Please only create issues for Love Potion as a whole.
+    * If you need help or want to chat you may contact Videah or myself on Discord or Twitter.
+Confirm the bug you are posting does indeed exist and you're not doing anything wrong.
+Please state what version of Love Potion you are using (semi-stable or unstable/git)
