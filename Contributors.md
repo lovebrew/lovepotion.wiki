@@ -21,6 +21,8 @@ Keep Allman braces for consistency.
 Class objects **require** a wrapper. This ensures they work as intended. 
     * For an example, please look at the `filesystem` module, specifically file.(cpp/h) and wrap_file.(cpp/h) 
 Module objects do not require a wrapper. They should be **singletons** if access is needed.
+All C++ object methods should be CamelCase, while wrappers e.g. wrap_file.(cpp/h) use camelCase.
+C++ objects must use the `love` namepace, much like the official version of LOVE.
 
 If you add an external library, please add the respective license to the license folder.
 Accurately test your changes, if it's a change that improves performance for example, make sure it actually improves performance!
