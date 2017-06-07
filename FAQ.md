@@ -9,7 +9,7 @@ Yes, see [here](https://github.com/TurtleP/LovePotion/wiki/Contributors) for mor
 
 #### How do I use this?
 
-Follow [this](https://github.com/TurtleP/LovePotion/wiki/ guide for setup, building, and more!
+Follow [this](https://github.com/TurtleP/LovePotion/wiki/) guide for setup, building, and more!
 
 #### How do I load my game?
 Games are loaded either from a `game` folder placed in the same directory as a built 3dsx, or
