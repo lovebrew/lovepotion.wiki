@@ -1,1 +1,1 @@
-1. [**Callbacks**](https://github.com/TurtleP/LovePotion/wiki/Callbacks)
+[**Callbacks**](https://github.com/TurtleP/LovePotion/wiki/Callbacks)
