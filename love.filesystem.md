@@ -58,6 +58,7 @@ function love.load()
     print(myFile:read()) --would print "What is love?"
     myFile:close()
 end
+```
 
 ```lua
 function love.load()
