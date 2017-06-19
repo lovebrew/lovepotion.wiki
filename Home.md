@@ -1,5 +1,5 @@
 ## Welcome to the LovePotion wiki!
-As you probably know by now, LÖVE is a framework for making 2D games in the Lua programming language. It can be used in anything from friendly open-source hobby projects, to evil, closed-source commercial ones. This wiki serves as a bridge between the official<sup>1</sup> and unofficial 3DS version found here.
+As you probably know by now, LÖVE is a framework for making 2D games in the Lua programming language. It can be used in anything from friendly open-source hobby projects, to evil, closed-source commercial ones. This wiki will refer to what is implemented specifically on Love Potion which will follow the official API. Please note that not _all_ functions of LOVE will be able to be implemented, such as shaders.
 
 ## Hello World
 This is the full source for 'hello world' in Love Potion. Running this code will white text on a black background.
@@ -10,5 +10,3 @@ function love.draw()
     love.graphics.print('Hello World!', 100, 100)
 end
 ```
-
-<sup>1</sup>PC (Windows, Mac, Linux), Android, and iOS
