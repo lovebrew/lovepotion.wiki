@@ -2,12 +2,12 @@
 
 [**Key Constants**](https://github.com/TurtleP/LovePotion/wiki/Key-Constants)
 
-[**love.audio**]
+[**love.audio**](https://github.com/TurtleP/LovePotion/wiki/love.audio)
 
-[**love.filesystem**]
+[**love.filesystem**](https://github.com/TurtleP/LovePotion/wiki/love.filesystem)
 
-[**love.keyboard**]
+[**love.keyboard**](https://github.com/TurtleP/LovePotion/wiki/love.keyboard)
 
-[**love.system**]
+[**love.system**](https://github.com/TurtleP/LovePotion/wiki/love.system)
 
-[**love.timer**]
+[**love.timer**](https://github.com/TurtleP/LovePotion/wiki/love.timer)
