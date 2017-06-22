@@ -19,9 +19,7 @@ Before you can install the dependencies, you must define paths for devkitarm, th
 #3DS HOMEBREW
 export DEVKITPRO=$HOME/devkitpro
 export DEVKITARM=$DEVKITPRO/devkitARM
-export AEMSTRO=$DEVKITPRO/aemstro
-export PATH=$PATH:$DEVKITARM/bin
-export PORTLIBS=$DEVKITPRO/portlibs/armv6k
+
 ```
 
 Once this has been done, you can save [this code](https://raw.githubusercontent.com/devkitPro/installer/master/perl/devkitARMupdate.pl) in a file named `devkitARMupdate.pl` in `/home/{username}/` or `~`. Open the terminal and navigate to where it was saved. Run `perl devkitARMupdate.pl` and it will install everything except the portlibs for you.
