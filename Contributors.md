@@ -1,10 +1,15 @@
 ### Hall of Fame
-* VideahGams
+* [VideahGams](https://github.com/videah)
     * Original contributions
     * Inspiration for 3DS Homebrew
 * Mik Embley
     * Contributing to the original version
+* [rweichler](https://github.com/rweichler)
+    * LuaJIT for 3DS
 
+### Debuggers
+* [MarcusD](https://github.com/MarcuzD)
+* [916253](https://github.com/916253)
 
 ### Contributing
 
