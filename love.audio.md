@@ -4,7 +4,15 @@ _Source_ - An object that plays audio
 
 ### Methods
 
-_Source:play()_ - Play the source
+_Source:play()_ - Play the `Source`
+
+_Source:setLooping(enable)_ - Set whether the `Source` should loop once done
+
+_Source:stop()_ - Stop playing the `Source`
+
+_Source:isPlaying()_ - Returns `true` if it's playing, `false` otherwise
+
+_Source:setVolume(volume)_ - Sets the volume of the `Source`. 0 for muted and 1 for full volume.
 
 ## Module Functions
 
