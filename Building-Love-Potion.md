@@ -2,7 +2,6 @@
 * [devkitARM](http://devkitpro.org/)
 * [ctrulib](https://github.com/smealum/ctrulib)
 * [3DS Portlibs](https://github.com/devkitPro/3ds_portlibs)
-    * libpng
     * libogg
     * zlib
 * [citro3d](https://github.com/fincs/citro3d)
