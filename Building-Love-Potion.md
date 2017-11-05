@@ -4,7 +4,6 @@
 * [3DS Portlibs](https://github.com/devkitPro/3ds_portlibs)
     * libpng
     * libogg
-    * libvorbis
     * zlib
 * [citro3d](https://github.com/fincs/citro3d)
 
@@ -32,7 +31,7 @@ To be sure that ctrulib is at its latest, either [clone or download](https://hel
 
 `Current Path: ~/ctrulib/libctru`
 
-Citro3D, however, must be on the `next` branch. On the Citro3D github repository, download the official repository [here](https://github.com/fincs/citro3d/archive/next.zip). Unzip the archive and in terminal, run `cd ../../citro3d-next/` and then `make install`.
+Citro3D, however, must be on the `next` branch. On the Citro3D github repository, download the official repository [here](https://github.com/fincs/citro3d/releases/latest). Unzip the archive and in terminal, run `cd ../../citro3d-next/` and then `make install`.
 
 `Current Path: ~/citro3d-next/`
 
