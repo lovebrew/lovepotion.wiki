@@ -22,6 +22,10 @@ _love.graphics.set3D(enable)_ - Sets whether to enable Super Stable™ 3D
 
 _love.graphics.setDepth(depth)_ - Sets the depth of Super Stable™ 3D
 
+_love.graphics.setColor(red, green, blue, alpha)_ - Sets the color used for drawing (alpha is optional)
+
+_love.graphics.setBackgroundColor( red, green, blue )_ - Sets the background color
+
 _love.graphics.line(x, y, endX, endY)_ - Draws a line
 
 _love.graphics.rectangle(mode, x, y, width, height)_ - Draws a rectangle either in 'fill' or 'line' mode at a specified x, y, width, and height
