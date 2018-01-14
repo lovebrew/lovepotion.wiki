@@ -10,8 +10,8 @@
 |left|D-Pad Left|
 |lbutton|L button|
 |rbutton|R button|
-|zlbutton|ZL Button (3DS XL)|
-|zrbutton|ZR Button (3DS XL)|
+|zlbutton|ZL Button (New 3DS)|
+|zrbutton|ZR Button (New 3DS)|
 |a|A Button|
 |b|B Button|
 |y|Y Button|
