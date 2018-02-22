@@ -1,3 +1,2 @@
-### 3DS
-
-### Switch
+_love.keyboard.setTextInput(enable)_ - Displays the Software Keyboard to enter text. 
+>The callback `love.textinput(text)` is then called on entering text with `OK` and the text is passed in the argument
