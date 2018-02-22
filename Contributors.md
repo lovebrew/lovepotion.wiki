@@ -21,9 +21,16 @@ Anyone can contribute to LövePotion, but there are a few guidelines.
 
 ### Pull Requests
 
-* Tabs for indentation, no spaces please.
-* Keep Allman braces for consistency.
-* Class objects **require** a wrapper. This ensures they work as intended.
+* Tabs (length of four (4)) for indentation, no spaces please.
+* Keep [Allman braces](https://pbs.twimg.com/media/CXlB_kpVAAA0pDM.png) for consistency.
+* If a statement is a single line, omit braces:
+```cpp
+if (something)
+  printf("Woah!\n");
+else
+  printf("Feels bad\n");
+```
+* Class objects **require** a wrapper. This is due to how the Lua C API works.
     * For an example, please look at the `filesystem` module, specifically file.(cpp/h) and wrap_file.(cpp/h) 
 * Modules are simply namespaces with C functions
 * All C++ object methods should be CamelCase, while wrappers e.g. wrap_file.(cpp/h) use camelCase.
