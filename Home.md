@@ -4,9 +4,17 @@ As you probably know by now, LÖVE is a framework for making 2D games in the Lua
 ## Hello World
 This is the full source for 'hello world' in Love Potion. Running this code will produce white text on a black background.
 
+### 3DS
 ```lua
 function love.draw()
     love.graphics.setScreen('top')
     love.graphics.print('Hello World!', 100, 100)
+end
+```
+
+### Switch
+```lua
+function love.load()
+    print('Hello World!')
 end
 ```
