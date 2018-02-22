@@ -7,6 +7,31 @@
 * [citro3d](https://github.com/fincs/citro3d)
 
 ## Windows
+First off, you'll want to download the [devkitPro Updater/Installer](https://sourceforge.net/projects/devkitpro/). If it asks to download an update, be sure to download it! When asked, select the "Download and install" option. You can choose to remove or keep the extra downloaded files, but it is reccomended that they are removed for more storage.
+
+![Select Minimal System and devkitARM](https://i.imgur.com/9osiiqb.png)
+
+Select Minimal System and devkitARM to be installed.
+
+![Install to c:\devkitPro](https://i.imgur.com/vrAEPRG.png)
+
+It is reccomended that you install to the default location at C:\devkitPro for easy access. Remember where you installed it to! Allow it to add itself to the Start Menu for easy access and continue with the installation process. Once the process is done, consider donating to devkitPro and close the installer.
+
+![Be sure that environment variables are correct](https://i.imgur.com/BSSKCpI.png)
+
+Add a DEVKITPRO, DEVKITARM, CC, CXX, environment variable and add the C:\devkitPro\devkitARM\bin folder to your PATH environment variable. The new variables must be formatted with forward slashes and the volume letter (in this case, C) as /c/. **Be sure to set the correct paths to the directories if you did not install them to the default location.** Afterward, either open Windows Explorer and shut it down with Task Manager or restart your computer to ensure that the environment variables are loaded.
+
+![Open MSYS](https://i.imgur.com/iH3o4WP.png)
+
+Open MSYS either through the Start Menu or in devkitPro\msys\msys.bat. This is a terminal, and you will use it to build LovePotion. Type in `$DEVKITPRO`, `$DEVKITARM`, `$CC`, `$CXX`, and `$PATH` and be sure that what you entered is correct.
+
+Download the [3ds-portlibs](https://github.com/devkitPro/3ds_portlibs), open MSYS and go into the directory (with `cd`) where you extracted them. Then run:
+```
+make zlib && make install-zlib
+make libogg && make install
+```
+
+You can now build LovePotion! Just use `make` in the directory with LovePotion and you should have your very own LovePotion built!
 
 ## macOS
 
