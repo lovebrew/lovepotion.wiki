@@ -20,7 +20,7 @@ loaded directly from RomFS if LövePotion is built with a `game` folder in its d
 There are a ton of ways to run LövePotion.
 [Start here!](http://smealum.github.io/3ds/)
 
-**Löve Potion** is developed using [Citra](http://citra-emu.org/) and real 3DS hardware via homebrew.
+**Löve Potion** is developed using [Citra](http://citra-emu.org/), [Yuzu](http://yuzu-emu.org), and real hardware via homebrew.
 
 To run your game in Citra, place your game folder in these locations:
 
@@ -29,7 +29,7 @@ To run your game in Citra, place your game folder in these locations:
 | Linux    | `~/.local/share/citra-emu/sdmc` |
 | Windows  | `[CITRA-FOLDER]/users/sdmc`     |
 
-#### Neat! I'm gonna send my game to Nintendo and get cartridge of my game and I'l-
+#### Neat! I'm gonna send my game to Nintendo and get cartridge of my game and I'll-
 
 Stop right there kiddo, this is for Homebrew only.
 This is not for releasing a real 3DS title. I dunno, contact Nintendo if that's what you want.
