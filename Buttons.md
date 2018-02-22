@@ -1,3 +1,4 @@
+### 3DS
 | Key Name | Description | 
 |----------|-------------|
 |cpadright|Circle Pad Right|
@@ -18,3 +19,5 @@
 |x|X Button|
 |start|Start Button|
 |select|Select Button|
+
+### Switch
