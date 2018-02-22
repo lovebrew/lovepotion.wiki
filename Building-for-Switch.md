@@ -3,6 +3,23 @@
 * [libnx](https://github.com/switchbrew/libnx)
 
 ## Windows
+First off, you'll want to download the [devkitPro Updater/Installer](https://sourceforge.net/projects/devkitpro/). If it asks to download an update, be sure to download it! When asked, select the "Download and install" option. You can choose to remove or keep the extra downloaded files, but it is reccomended that they are removed for more storage.
+
+![Select Minimal System and devkitA64](https://i.imgur.com/WelESpD.png)
+
+Select Minimal System and devkitA64 to be installed.
+
+![Install to c:\devkitPro](https://i.imgur.com/vrAEPRG.png)
+
+It is reccomended that you install to the default location at C:\devkitPro for easy access. Remember where you installed it to! Allow it to add itself to the Start Menu for easy access and continue with the installation process. Once the process is done, consider donating to devkitPro and close the installer.
+
+![Be sure that environment variables are correct](https://i.imgur.com/447H1GO.png)
+
+Add a DEVKITPRO environment variable and add the C:\devkitPro\devkitA64\bin folder to your PATH environment variable. The DEVKITPRO variable must be formatted with forward slashes and the volume letter (in this case, C) as /c/. **Be sure to set the correct paths to the directories if you did not install them to the default location.** Afterward, either open Windows Explorer and shut it down with Task Manager or restart your computer to ensure that the environment variables are loaded.
+
+![Open MSYS](https://i.imgur.com/fdp0HBT.png)
+
+Open MSYS either through the Start Menu or in devkitPro\msys\msys.bat. This is a terminal, and you will use it to build LovePotion. Type in `$DEVKITPRO` and `$PATH` and be sure that what you entered is correct. Change directories to the location where you downloaded LovePotion (i.e. `cd /c/path/to/LovePotion`) and in the directory with the Makefile run `make` to build the binaries. Congrats, you built LovePotion!
 
 ## macOS
 
