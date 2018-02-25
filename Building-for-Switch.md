@@ -25,8 +25,6 @@ Open MSYS either through the Start Menu or in devkitPro\msys\msys.bat. This is a
 
 ## Linux
 
-# Linux LovePotion Switch Guide
-
 Follow [this](http://switchbrew.org/index.php?title=Setting_up_Development_Environment#Unix-like_platforms) to set up a development environment.
 
 Clone the `switch` branch of the LovePotion git repo.
