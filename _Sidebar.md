@@ -1,0 +1,10 @@
+- [Home](https://github.com/TurtleP/LovePotion/wiki/Home)
+- 3DS
+  - Building
+  - Changes
+  - Running
+- Switch
+  - Building
+  - Changes
+  - Running
+- FAQ
