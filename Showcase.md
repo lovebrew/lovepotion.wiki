@@ -1,4 +1,6 @@
-# Require v1.0.8!<sup>1</sup>
+## 3DS
+
+### Require v1.0.8!<sup>1</sup>
 * [Picroxx!](https://gbatemp.net/threads/picroxx-the-ultimate-picross-clone.412055) by Substance12
 * [Space Shooter Game](http://novaember.com/s/8f9453/FIrGGQ.mp4) by Darkwater
 * [Ludum Dare 33 Entry](http://ludumdare.com/compo/ludum-dare-33/?action=preview&uid=31436) by Videah
@@ -10,7 +12,10 @@
 * [ravimid](https://hoksy.itch.io/ravimid) by hoksy "raisin bran" jp
 * [Jetski 3DS](https://github.com/miltoncandelero/JETSKI-3DS/releases/tag/Potato-Version) by miltoncandelero
 
-# Latest
+### Latest
+
+## Switch
+Soon™
 
 Send me your projects so I can showcase them here!
 

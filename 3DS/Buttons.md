@@ -19,5 +19,3 @@
 |x|X Button|
 |start|Start Button|
 |select|Select Button|
-
-### Switch

@@ -9,3 +9,4 @@
   - [Changes](https://github.com/TurtleP/LovePotion/wiki/Changes-from-Love2D-(Switch))
   - [Running](https://github.com/TurtleP/LovePotion/wiki/Running-(Switch))
 - [FAQ](https://github.com/TurtleP/LovePotion/wiki/FAQ)
+- [Game Showcase](https://github.com/TurtleP/LovePotion/wiki/Showcase)
