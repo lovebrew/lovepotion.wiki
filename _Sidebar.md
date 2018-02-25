@@ -1,10 +1,11 @@
 - [Home](https://github.com/TurtleP/LovePotion/wiki/Home)
+- [Changes](https://github.com/TurtleP/LovePotion/wiki/Changes-from-Love2D-(General))
 - 3DS
   - [Building](https://github.com/TurtleP/LovePotion/wiki/Building-for-3DS)
-  - Changes
+  - [Changes](https://github.com/TurtleP/LovePotion/wiki/Changes-from-Love2D-(3DS))
   - Running
 - Switch
   - [Building](https://github.com/TurtleP/LovePotion/wiki/Building-for-Switch)
-  - Changes
+  - [Changes](https://github.com/TurtleP/LovePotion/wiki/Changes-from-Love2D-(Switch))
   - Running
-- FAQ
+- [FAQ](https://github.com/TurtleP/LovePotion/wiki/FAQ)
