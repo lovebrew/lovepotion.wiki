@@ -3,9 +3,9 @@
 - 3DS
   - [Building](https://github.com/TurtleP/LovePotion/wiki/Building-for-3DS)
   - [Changes](https://github.com/TurtleP/LovePotion/wiki/Changes-from-Love2D-(3DS))
-  - Running
+  - [Running](https://github.com/TurtleP/LovePotion/wiki/Running-(3DS))
 - Switch
   - [Building](https://github.com/TurtleP/LovePotion/wiki/Building-for-Switch)
   - [Changes](https://github.com/TurtleP/LovePotion/wiki/Changes-from-Love2D-(Switch))
-  - Running
+  - [Running](https://github.com/TurtleP/LovePotion/wiki/Running-(Switch))
 - [FAQ](https://github.com/TurtleP/LovePotion/wiki/FAQ)
