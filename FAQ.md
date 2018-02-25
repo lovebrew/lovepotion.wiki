@@ -14,4 +14,4 @@ See [this](https://github.com/TurtleP/LovePotion/wiki/) guide for setup, buildin
 #### Neat! I'm gonna send my game to Nintendo and get cartridge of my game and I'll-
 
 Stop right there kiddo, this is for Homebrew only.
-This is not for releasing a real 3DS title. I dunno, contact Nintendo if that's what you want.
+This is not for releasing a real console title. I dunno, contact Nintendo if that's what you want.
