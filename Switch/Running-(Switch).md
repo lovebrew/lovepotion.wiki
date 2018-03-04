@@ -16,7 +16,10 @@ To verify, make sure that your SD card is as follows:
         └── lovepotion.nro
 ```
 
-There is only one (reliable) way to run Löve Potion at the moment.
+See [here](https://love2d.org/wiki/love) for info about `main.lua` and [here](https://love2d.org/wiki/Config_Files) for `conf.lua`. Currently only the `console`, `version`, and `identity` flags are supported.
+
+There is only one (reliable) way to run Löve Potion (at least on hardware) at the moment.
 [Start here!](https://switchbrew.github.io/nx-hbl/)
 
-**Löve Potion** is developed using [Yuzu](http://yuzu-emu.org/) and real hardware via homebrew.
+
+**Löve Potion** is developed using [RyujiNX](https://zoltx23.github.io/ryujinx-emu/), [Yuzu](http://yuzu-emu.org/) and real hardware via homebrew.
