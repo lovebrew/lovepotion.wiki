@@ -17,7 +17,9 @@ To verify, make sure that your SD card is as follows:
         └── lovepotion.3dsx
 ```
 
-There are a ton of ways to run Löve Potion.
+See [here](https://love2d.org/wiki/love) for info about `main.lua` and [here](https://love2d.org/wiki/Config_Files) for `conf.lua`. Currently only the `console`, `version`, and `identity` flags are supported.
+
+There are a ton of ways to run Löve Potion on hardware.
 [Start here!](http://smealum.github.io/3ds/)
 
 **Löve Potion** is developed using [Citra](http://citra-emu.org/) and real hardware via homebrew.
