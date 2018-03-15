@@ -30,7 +30,7 @@ To run your game in Citra, place your game folder in these locations:
 | Platform | Path                            |
 |----------|---------------------------------|
 | Linux    | `~/.local/share/citra-emu/sdmc` |
-| Windows  | `[CITRA-FOLDER]/users/sdmc`     |
+| Windows  | `%appdata%\Citra\sdmc`     |
 
 ### CTR Importable Archive (CIA) File
 Please before you build you do the following:
