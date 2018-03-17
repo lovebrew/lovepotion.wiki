@@ -21,5 +21,12 @@ See [here](https://love2d.org/wiki/love) for info about `main.lua` and [here](ht
 There is only one (reliable) way to run Löve Potion (at least on hardware) at the moment.
 [Start here!](https://switchbrew.github.io/nx-hbl/)
 
+### Ryujinx
+To run your game in Ryujinx, place your game folder in these locations:
+
+| Platform | Path                            |
+|----------|---------------------------------|
+| Linux    | `~/.config/RyuFS/sdmc` |
+| Windows  | `%appdata%\RyuFS\sdmc`     |
 
 **Löve Potion** is developed using [RyujiNX](https://zoltx23.github.io/ryujinx-emu/), [Yuzu](http://yuzu-emu.org/) and real hardware via homebrew.
