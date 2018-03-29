@@ -2,6 +2,11 @@
 * [devkitAArch64](http://devkitpro.org/)
 * [libnx](https://github.com/switchbrew/libnx)
 
+### [Portlibs](https://devkitpro.org/viewtopic.php?f=13&t=8702)
+* sdl2
+* sdl_mixer
+* freetype2
+
 ## Windows
 First off, you'll want to download the [devkitPro Updater/Installer](https://sourceforge.net/projects/devkitpro/). If it asks to download an update, be sure to download it! When asked, select the "Download and install" option. You can choose to remove or keep the extra downloaded files, but it is reccomended that they are removed for more storage.
 
