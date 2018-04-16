@@ -5,8 +5,8 @@ As you probably know by now, LÖVE is a framework for making 2D games in the Lua
 This is the full source for 'hello world' in Love Potion.
 
 ```lua
-function love.load()
-    print('Hello World!')
+function love.draw()
+    love.graphics.print('Hello World!', 400, 300)
 end
 ```
 
