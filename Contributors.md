@@ -2,14 +2,15 @@
 * [VideahGams](https://github.com/videah)
     * Original contributions
     * Inspiration for 3DS Homebrew
-* Mik Embley
-    * Contributing to the original version
+* [Mik Embley](https://github.com/mikembley)
+    * Creating the Switch no game assets
 * [rweichler](https://github.com/rweichler)
     * LuaJIT for 3DS
 
 ### Debuggers
 * [MarcusD](https://github.com/MarcuzD)
 * [916253](https://github.com/916253)
+* [7 v 1](https://github.com/afriendlytrashcan)
 
 ### Contributing
 
