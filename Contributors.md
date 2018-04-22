@@ -7,6 +7,9 @@
 * [rweichler](https://github.com/rweichler)
     * LuaJIT for 3DS
 
+### Contributors
+* [notquiteapex](https://github.com/aqex71)
+
 ### Debuggers
 * [MarcusD](https://github.com/MarcuzD)
 * [916253](https://github.com/916253)
