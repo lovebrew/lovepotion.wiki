@@ -11,6 +11,7 @@
 * [MarcusD](https://github.com/MarcuzD)
 * [916253](https://github.com/916253)
 * [7 v 1](https://github.com/afriendlytrashcan)
+- [Val](https://github.com/valliantstorme)
 
 ### Contributing
 
