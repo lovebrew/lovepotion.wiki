@@ -1,5 +1,6 @@
 - [Home](https://github.com/TurtleP/LovePotion/wiki/Home)
 - [Changes](https://github.com/TurtleP/LovePotion/wiki/Changes-from-Love2D-(General))
+- [Contributions](https://github.com/TurtleP/LovePotion/wiki/Contributors)
 - 3DS
   - [Building](https://github.com/TurtleP/LovePotion/wiki/Building-for-3DS)
   - [Changes](https://github.com/TurtleP/LovePotion/wiki/Changes-from-Love2D-(3DS))
