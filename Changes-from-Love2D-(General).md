@@ -14,6 +14,11 @@ _love.system.getUsername()_ - Returns the system's username
 ## 3DS
 _love.graphics.newFont(path)_ Loads a png atlas with .json configuration instead of the .ttf normally supplied.
 >Use [this](https://github.com/andryblack/fontbuilder) to build the font
-- Usage: `myFont = love.graphics.newFont("myFont.ttf")
 
-_love.graphics.newImage(path)_ requires loading a .t3x file, but passing the filename with ".png" as the extension, e.g. _myImage = love.graphics.newImage("myImage.png")_. This was done to ensure compatibility. To convert these to t3x, use devkitpro-pacman to install the tex3ds tool and [this](https://github.com/TurtleP/Convert3x) to recursively convert them when loading it to your 3DS application.
+- Usage: `myFont = love.graphics.newFont("myFont.ttf")`
+
+_love.graphics.newImage(path)_ requires loading a .t3x file, extension modification is not required.
+
+- Usage: `myImage = love.graphics.newImage("myImage.png")`
+
+This was done to ensure compatibility. To convert these to t3x, use devkitpro-pacman to install the tex3ds tool and [this](https://github.com/TurtleP/Convert3x) to recursively convert them when loading it to your 3DS application. Please note, tex3ds only converts *.png files.
