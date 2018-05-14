@@ -12,7 +12,7 @@ _love.system.getWifiStatus()_ - Returns `true` if there is an internet connectio
 _love.system.getUsername()_ - Returns the system's username
 
 ## 3DS
-_love.graphics.newFont(path)_ Loads a png atlas with .json configuration instead of the .ttf normally supplied.
+_love.graphics.newFont(path)_ Loads a t3x with .json configuration instead of the .ttf normally supplied.
 >Use [this](https://github.com/andryblack/fontbuilder) to build the font
 
 - Usage: `myFont = love.graphics.newFont("myFont.ttf")`
