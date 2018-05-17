@@ -1,8 +1,7 @@
-## Dependencies
-* [devkitAArch64](http://devkitpro.org/)
-* [libnx](https://github.com/switchbrew/libnx)
+### [Dependencies and Portlibs](https://devkitpro.org/viewtopic.php?f=13&t=8702)<sup>1</sup>
+* devkitA64
+* libnx
 
-### [Portlibs](https://devkitpro.org/viewtopic.php?f=13&t=8702)<sup>1</sup>
 * sdl2
 * sdl2_mixer
 * sdl2_ttf
@@ -10,7 +9,7 @@
 * sdl2_gfx
 * freetype2
 
-<sup>1</sup>devkitpro pacman will auto install any dependencies these portlibs require, e.g. libpng or libivorbisdec
+<sup>1</sup>devkitpro pacman will auto install any dependencies these require, e.g. libpng or libivorbisdec
 
 ## Windows
 First off, you'll want to download the [devkitPro Updater/Installer](https://sourceforge.net/projects/devkitpro/). If it asks to download an update, be sure to download it! When asked, select the "Download and install" option. You can choose to remove or keep the extra downloaded files, but it is reccomended that they are removed for more storage.
