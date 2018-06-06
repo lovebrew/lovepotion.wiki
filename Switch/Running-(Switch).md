@@ -1,5 +1,5 @@
 ### Homebrew Launcher
-Games are loaded either from a `game` folder placed in the same directory as a built nro.
+Games are loaded either from a `game` folder placed in the same directory or as part of a built nro.
 
 To verify, make sure that your SD card is as follows:
 
