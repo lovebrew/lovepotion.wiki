@@ -1,7 +1,7 @@
 #### Can I run my LÖVE game on this?
 
 Running your game without any changes is very unlikely.
-It's recommended to currently use LövePotion to make games from the ground up.
+It's recommended to currently use Löve Potion to make games from the ground up.
 
 #### Can I help?
 
