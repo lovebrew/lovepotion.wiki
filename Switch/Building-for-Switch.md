@@ -11,7 +11,7 @@
 
 <sup>1</sup>devkitpro pacman will auto install any dependencies these require, e.g. libpng or libivorbisdec
 
-## Windows
+## Windows (THIS GUIDE IS NOT UP TO DATE, AND WILL BE UPDATED SOON)
 First off, you'll want to download the [devkitPro Updater/Installer](https://sourceforge.net/projects/devkitpro/). If it asks to download an update, be sure to download it! When asked, select the "Download and install" option. You can choose to remove or keep the extra downloaded files, but it is reccomended that they are removed for more storage.
 
 ![Select Minimal System and devkitA64](https://i.imgur.com/WelESpD.png)
