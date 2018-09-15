@@ -1,4 +1,5 @@
 - [Home](https://github.com/TurtleP/LovePotion/wiki/Home)
+- [Community](https://github.com/TurtleP/LovePotion/wiki/Community)
 - [Changes](https://github.com/TurtleP/LovePotion/wiki/Changes-from-Love2D-(General))
 - [Packaging Your Game](https://github.com/TurtleP/LovePotion/wiki/Packaging-Your-Game)
 - [Contributions](https://github.com/TurtleP/LovePotion/wiki/Contributors)
