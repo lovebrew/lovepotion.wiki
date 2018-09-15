@@ -1,23 +1,5 @@
 ### Homebrew Launcher
-Games are loaded either from a `game` folder placed in the same directory as a built 3dsx, or
-loaded directly from RomFS if Löve Potion is built with a `game` folder in its directory.
-
-To verify, make sure that your SD card is as follows:
-
-```
-.
-├── boot.3dsx
-├── Nintendo 3DS
-└── 3ds
-    ├── *any other apps*
-    └── lovepotion
-        ├── game
-        │   ├── conf.lua
-        │   └── main.lua
-        └── lovepotion.3dsx
-```
-
-See [here](https://love2d.org/wiki/love) for info about `main.lua` and [here](https://love2d.org/wiki/Config_Files) for `conf.lua`. Currently only the `console`, `version`, and `identity` flags are supported.
+See [here](https://github.com/TurtleP/LovePotion/wiki/Packaging-Your-Game) for building you game
 
 There are a ton of ways to run Löve Potion on hardware.
 [Start here!](http://smealum.github.io/3ds/)
