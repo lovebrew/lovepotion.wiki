@@ -27,7 +27,7 @@ Anyone can contribute to LövePotion, but there are a few guidelines.
 
 ### Pull Requests
 
-* Tabs (length of four (4)) for indentation, no spaces please.
+* Four (4) spaces for indentation, no tabs please.
 * Keep [Allman braces](https://pbs.twimg.com/media/CXlB_kpVAAA0pDM.png) for consistency.
 * If a statement is a single line, omit braces:
 ```cpp
