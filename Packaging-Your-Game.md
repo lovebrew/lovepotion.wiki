@@ -11,6 +11,7 @@
     - switch-tools
 
 <sup>1</sup>On Windows, the command is simply `pacman`, and sudo is not required
+
 <sup>2</sup>Only on Linux
 
 ## Packaging your Game or Examples<sup>1</sup>
