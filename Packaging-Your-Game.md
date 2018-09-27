@@ -3,14 +3,16 @@
     - Follow [these](http://switchbrew.org/index.php?title=Setting_up_Development_Environment) instructions from the official switchbrew wiki to do this
 
 ### Packages
-- Run `sudo (dkp-)pacman -Syyu to sync and update the package listing
+- Run `sudo (dkp-)pacman -Syyu to sync and update the package listing<sup>1</sup>
 - Install the following via `sudo (dkp-)pacman -S <name>`:
     - devkit-env
     - general-tools
     - 3dstools
-    - switchtools
+    - switch-tools
 
-## Compiling your Game or Examples<sup>1</sup>
+<sup>1</sup>On Windows, the command is simply `pacman`
+
+## Packaging your Game or Examples<sup>1</sup>
 
 1. Download the latest Switch or 3DS release as a *.elf (if applicable) [here](https://github.com/TurtleP/LovePotion/releases).
 2. Place it at the top level of a directory where you will put your personal Love Potion projects.
