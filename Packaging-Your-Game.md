@@ -5,12 +5,13 @@
 ### Packages
 - Run `sudo (dkp-)pacman -Syyu to sync and update the package listing<sup>1</sup>
 - Install the following via `sudo (dkp-)pacman -S <name>`:
-    - devkit-env
+    - devkit-env<sup>2</sup>
     - general-tools
     - 3dstools
     - switch-tools
 
-<sup>1</sup>On Windows, the command is simply `pacman`
+<sup>1</sup>On Windows, the command is simply `pacman`, and sudo is not required
+<sup>2</sup>Only on Linux
 
 ## Packaging your Game or Examples<sup>1</sup>
 
