@@ -13,3 +13,4 @@ One important distinction between Love and LovePotion is that LovePotion does al
 love.filesystem.getDirectoryItems("romfs:/MySprites/") -- Will be nil even if /MySprites/ exists
 love.filesystem.getDirectoryItems("romfs:/MySprites") -- Will be valid if /MySprites/ exists
 ```
+This is not the intended behavior of the program, this bug will be fixed soon (hopefully)
