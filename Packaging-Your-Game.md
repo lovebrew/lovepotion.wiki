@@ -3,7 +3,7 @@
     - Follow [these](http://switchbrew.org/index.php?title=Setting_up_Development_Environment) instructions from the official switchbrew wiki to do this
 
 ### Packages
-- Run `sudo (dkp-)pacman -Syyu to sync and update the package listing<sup>1</sup>
+- Run `sudo (dkp-)pacman -Syyu` to sync and update the package listing<sup>1</sup>
 - Install the following via `sudo (dkp-)pacman -S <name>`:
     - devkit-env<sup>2</sup>
     - general-tools
